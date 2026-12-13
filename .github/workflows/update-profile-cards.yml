@@ -22,7 +22,9 @@ jobs:
       - uses: actions/checkout@v6
 
       - name: Generate trophy card
-        uses: ryo-ma/github-profile-trophy@ccb591b887775ee567c0d9a38424ddfb9b1906c4
+        id: trophy
+        continue-on-error: true
+        uses: ryo-ma/github-profile-trophy@43736b50a82fca73c8df1c81abb40aa03519975c
         with:
           username: ${{ github.repository_owner }}
           output_path: profile/trophy.svg
@@ -30,9 +32,12 @@ jobs:
           theme: onedark
 
       - name: Hide Reviews trophy
+        if: steps.trophy.outcome == 'success'
         run: python .github/scripts/hide-trophy.py profile/trophy.svg Reviews
 
       - name: Generate stats card
+        id: stats
+        continue-on-error: true
         uses: stats-organization/github-readme-stats-action@6269b9a08af89020bb86cde31485d18c7d41ac33
         with:
           card: stats
@@ -41,6 +46,8 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate top languages card
+        id: langs
+        continue-on-error: true
         uses: stats-organization/github-readme-stats-action@6269b9a08af89020bb86cde31485d18c7d41ac33
         with:
           card: top-langs
@@ -49,6 +56,8 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate contribution snake
+        id: snake
+        continue-on-error: true
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
           github_user_name: ${{ github.repository_owner }}
@@ -65,3 +74,8 @@ jobs:
           git commit -m "Update profile cards"
           git push
 
+      - name: Report failed cards
+        if: steps.trophy.outcome == 'failure' || steps.stats.outcome == 'failure' || steps.langs.outcome == 'failure' || steps.snake.outcome == 'failure'
+        run: |
+          echo "trophy=${{ steps.trophy.outcome }} stats=${{ steps.stats.outcome }} langs=${{ steps.langs.outcome }} snake=${{ steps.snake.outcome }}"
+          exit 1
