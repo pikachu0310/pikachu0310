@@ -6,16 +6,31 @@
 
 Web engineer and VR creator at Institute of Science Tokyo (a.k.a. teruki0310). I build backends in Go, web services, and VRChat worlds.
 
-**[pichu.dev](https://pichu.dev)**（ポートフォリオ） · [traP の記事](https://trap.jp/author/pikachu/) · [X](https://x.com/pikachu0310main) · [LinkedIn](https://www.linkedin.com/in/pikachu0310/)
+## 📌 ポートフォリオ — [pichu.dev](https://pichu.dev)
 
-## いま作っているもの <sub>2026年12月</sub>
+作品・経歴・登壇・記事は、すべて **[pichu.dev](https://pichu.dev)** にまとめています。ここに載せているのはその一部です。
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://push.trap.games/"><img src="./profile/now/massive-medal-pusher.jpg" alt="クソでっけぇプッシャーゲームのロゴと、メダルが積み上がった VRChat ワールド" width="100%"></a>
+      <a href="https://pichu.dev"><img src="./profile/portfolio/pichu-dev-home.jpg" alt="pichu.dev のホーム。自己紹介と代表作・制作と活動への入口" width="100%"></a>
+      <p align="center"><b><a href="https://pichu.dev">pichu.dev</a></b><br>代表作と、制作・活動の一覧</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://pichu.dev/map/"><img src="./profile/portfolio/pichu-dev-map.jpg" alt="pichu.dev のマップ。これまでの人生と活動を項目と線でつないだ図" width="100%"></a>
+      <p align="center"><b><a href="https://pichu.dev/map/">人生・活動まる分かりマップ</a></b><br>これまでの歩みを1枚の図で</p>
+    </td>
+  </tr>
+</table>
+
+## 代表作
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://push.trap.games/"><img src="./profile/works/massive-medal-pusher.jpg" alt="クソでっけぇプッシャーゲームのロゴと、メダルが積み上がった VRChat ワールド" width="100%"></a>
       <h3>クソでっけぇプッシャーゲーム</h3>
-      <p>VRChat のメダルプッシャー（チーム制作）。Go のデータサーバー・クラウドセーブ・公開 Web を担当していて、今も更新を続けています。</p>
+      <p>VRChat のメダルプッシャー（チーム制作）。初期のワールド実装、Go のデータサーバー、クラウドセーブ、公開 Web を担当し、今も更新を続けています。</p>
       <p>
         <a href="https://vrchat.com/home/world/wrld_1af53798-92a3-4c3f-99ae-a7c42ec6084d/info">ワールド</a> ·
         <a href="https://push.trap.games/">Web</a> ·
@@ -24,34 +39,30 @@ Web engineer and VR creator at Institute of Science Tokyo (a.k.a. teruki0310). I
       </p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://mairec.pichu.dev/"><img src="./profile/now/mairec.jpg" alt="MaiRec の公開プロフィール。Rating とベスト枠の譜面が並ぶ" width="100%"></a>
-      <h3>MaiRec</h3>
-      <p>maimai のスコア管理ツール。全スコアと Rating の履歴をまとめて、次に狙う譜面まで出します。企画から運用まで個人で作っています。</p>
+      <a href="https://trap.jp/post/2271/"><img src="./profile/works/neoshowcase.jpg" alt="NeoShowcase の技育展2023決勝発表の表紙。管理画面と開発メンバー" width="100%"></a>
+      <h3>NeoShowcase</h3>
+      <p>traP の作品公開を支える内製 PaaS。Git から簡単に作品を公開できます。初期のメイン開発者 4 人の 1 人。技育展2023 ファイナル・GMO インターネット企業賞。</p>
       <p>
-        <a href="https://mairec.pichu.dev/">MaiRec</a> ·
-        <a href="https://mairec.pichu.dev/users/pikachu">公開プロフィールの例</a>
+        <a href="https://trap.jp/post/2271/">概要の記事</a> ·
+        <a href="https://trap.jp/post/2088/">フロントエンド開発ログ</a> ·
+        <a href="https://docs.google.com/presentation/d/1yT5eRL5MlHdntEvaViytcA9luwsCvG79p68yMV0JgE4/edit?slide=id.kf32iJYF">技育展の発表スライド</a>
       </p>
     </td>
   </tr>
 </table>
 
-ふだん使っている道具も公開しています。
-
-- **[Discord Codex Bot](https://github.com/pikachu0310/discord-codex-bot)** — Discord のスレッドから Codex を並べて動かす Bot。スレッドごとに作業コピーとセッションを分けて、続きから頼めます。
-- **[スタックちゃん × Claude](https://github.com/pikachu0310/stackchan-agent-overview)** — 机の上のスタックちゃんの会話を、PC の Claude で動かすサーバー。首を動かす・カメラで見る・目覚ましなども Claude が使えます。
-
-VRChat のワールドもいくつか並行して作っています。公開したものは [pichu.dev](https://pichu.dev) に載せます。
-
 ## これまでの主な作品と実績
 
 - **[traQ](https://github.com/traPtitech/traQ)** — traP の部内 SNS。バックエンドのメインメンテナー。LiveKit で通話・画面共有を作り、ハッカソンで最優秀賞（[記事](https://trap.jp/post/2598/)）
-- **[NeoShowcase](https://trap.jp/post/2271/)** — traP の作品公開を支える内製 PaaS。初期のメイン開発者 4 人の 1 人。技育展2023 ファイナル・GMO インターネット企業賞
+- **[MaiRec](https://mairec.pichu.dev/)** — maimai のスコア管理ツール。全スコアと Rating の履歴をまとめて、次に狙う譜面まで出します。企画から運用まで個人で開発
 - **[School Breakin' Tag](https://trap.jp/post/2026/)** — 校舎を壊して逃げ道を変える VRChat の鬼ごっこ。主にプログラミングを担当。IVRC2024 メタバース部門 LEAP STAGE Unity 賞
 - **[Stellagate](https://store.steampowered.com/app/2721030/Stellagate/)** — traP のパズルアクションゲーム。プログラマーとして参加。TGS2024 Selected Indie 80 に選出
 - **[ISUCON 講習会](https://isucon-workshop.trap.show/)** — 初心者向けの講習会を開き、教材を全部書きました。ISUCON13・14 に出場し、部内の PISCON も主催
 - **ICTSC2025** — 予選 1 位・決勝進出
 - **[マスコットにべろべろ舐められるワールド](https://vrchat.com/home/world/wrld_1dcfd5d2-f86e-4883-ad8d-4d171023189c/info)** — 舐められる体験を突き詰めた VRChat ワールド
 - **[イカンデミンドコントロール](https://trap.jp/post/1903/)** — リズム入力の精度が攻撃力になるシューティング。サブリーダーとレベルデザインを担当。2023 年春ハッカソン最優秀賞
+
+**→ ほかの作品と詳しい担当範囲は [pichu.dev](https://pichu.dev) へ**
 
 ## 活動
 
@@ -64,10 +75,3 @@ VRChat のワールドもいくつか並行して作っています。公開し�
 
 [![GitHub stats](./profile/github-stats.svg)](https://github.com/anuraghazra/github-readme-stats)
 [![Top languages](./profile/top-langs.svg)](https://github.com/anuraghazra/github-readme-stats)
-
-<details>
-<summary>自己紹介マップ（Cacoo）</summary>
-
-[![自己紹介マップ](https://cacoo.com/diagrams/YRsED6KwGUDoJ2rq-A49EB.png)](https://pichu.dev/map/)
-
-</details>
