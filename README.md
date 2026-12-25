@@ -22,8 +22,7 @@ I build web services, VRChat worlds, and games. My main focus is backend develop
       <a href="https://pichu.dev/works/neoshowcase/"><img src="./profile/works/neoshowcase.jpg" alt="NeoShowcase の技育展2023決勝発表の表紙。管理画面と開発メンバー" width="100%"></a>
       <h3>NeoShowcase</h3>
       <p><b>1,000 以上のアプリが稼働・技育展2023 ファイナル・GMO インターネット企業賞</b></p>
-      <p>Git と連携して作品を公開できる、traP の内製 PaaS。初期のメイン開発者 4 人の 1 人として、管理画面のフロントエンドと技育展での発表を担当。</p>
-      <p><i>An in-house PaaS running 1,000+ apps. One of four initial core developers.</i></p>
+      <p>Git と連携して作品を公開できる、traP の内製 PaaS。初期のメイン開発者 4 人の 1 人。管理画面のフロントエンドと発表を担当。</p>
       <p>
         <a href="https://trap.jp/post/2271/">紹介記事</a> ·
         <a href="https://github.com/traPtitech/NeoShowcase">ソース</a> ·
@@ -34,8 +33,7 @@ I build web services, VRChat worlds, and games. My main focus is backend develop
       <a href="https://pichu.dev/works/traq-qall-livekit/"><img src="./profile/works/traq-qall.jpg" alt="traQ の通話中に traP のサイトを画面共有している様子。下に参加者と操作ボタンが並ぶ" width="100%"></a>
       <h3>traQ 通話・画面共有</h3>
       <p><b>traP 冬ハッカソン 最優秀賞・traQ で本番利用</b></p>
-      <p>部内 SNS traQ のメインメンテナーとしてバックエンドを継続開発。LiveKit を使った通話・画面共有と、traQ とつなぐサーバーを実装しました。</p>
-      <p><i>Calls and screen sharing for traQ, built with LiveKit. Hackathon grand prize, now in production.</i></p>
+      <p>部内 SNS traQ のメインメンテナー。LiveKit の通話・画面共有を traQ につなぐサーバーを実装。</p>
       <p>
         <a href="https://trap.jp/post/2598/">記事</a> ·
         <a href="https://github.com/pikachu0310/livekit-server">連携サーバーのソース</a> ·
@@ -48,8 +46,7 @@ I build web services, VRChat worlds, and games. My main focus is backend develop
       <a href="https://pichu.dev/works/mascot-lick-world/"><img src="./profile/works/mascot-lick-world.jpg" alt="マスコットが舐める演出を見せる「マスコットにべろべろされる！」の公開画像" width="100%"></a>
       <h3>マスコットにべろべろ舐められるワールド</h3>
       <p><b>6.8万 Visits・5,800 Favorites</b></p>
-      <p>マスコットに舐められる体験をとことん追求し、演出とギミックを詰め込んだ VRChat ワールド（共同制作）。ワールドの制作と公開を担当。ブラウザ版も作りました。</p>
-      <p><i>A VRChat world where mascots lick you. Also playable in a browser, no headset needed.</i></p>
+      <p>舐められる体験をとことん追求した VRChat ワールド（共同制作）。ワールドの制作と公開を担当。ブラウザ版もあります。</p>
       <p>
         <a href="https://pero.pichu.dev/play/">ブラウザで遊ぶ</a> ·
         <a href="https://vrchat.com/home/world/wrld_1dcfd5d2-f86e-4883-ad8d-4d171023189c/info">VRChat で遊ぶ</a>
@@ -59,8 +56,7 @@ I build web services, VRChat worlds, and games. My main focus is backend develop
       <a href="https://pichu.dev/works/mairec/"><img src="./profile/works/mairec.jpg" alt="MaiRec の公開ユーザーページ。Rating と Best 枠のスコアカードが並んでいる" width="100%"></a>
       <h3>MaiRec</h3>
       <p><b>個人開発・公開運用中</b></p>
-      <p>maimai のスコアや Rating 履歴を記録・分析できるサイト。企画・設計・実装・運用をすべて一人でやっています。</p>
-      <p><i>A score tracker for maimai. Designed, built, and run solo.</i></p>
+      <p>maimai のスコアや Rating 履歴を記録・分析できるサイト。企画から運用まで一人で。</p>
       <p>
         <a href="https://mairec.pichu.dev/">使う</a> ·
         <a href="https://mairec.pichu.dev/users/pikachu">公開プロフィールの例</a>
@@ -69,24 +65,19 @@ I build web services, VRChat worlds, and games. My main focus is backend develop
   </tr>
 </table>
 
+*Also: **NeoShowcase**, an in-house PaaS running 1,000+ apps (one of four initial core developers) · **traQ calls & screen sharing** with LiveKit, a hackathon grand prize now in production · **a VRChat world where mascots lick you**, 68K visits and playable in a browser · **MaiRec**, a maimai score tracker I design, build, and run solo.*
+
 ## 最近つくったもの
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://pikachu0310.itch.io/mahori"><img src="./profile/works/mahori.jpg" alt="光る杖を持った主人公コハクと相棒のポルが並ぶ、まほりのタイトル画面" width="100%"></a>
-      <p><b><a href="https://pikachu0310.itch.io/mahori">まほり 〜虹宝石をさがして〜</a></b><br>杖に呪文を組み合わせて掘り進む採掘アクション。PC のブラウザで遊べます（個人制作）。</p>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://pikachu0310.itch.io/lick-or-escape"><img src="./profile/works/lick-or-escape.jpg" alt="館の前に集まったマスコットたちと、Lick or Escape のタイトル" width="100%"></a>
-      <p><b><a href="https://pikachu0310.itch.io/lick-or-escape">Lick or Escape ぺろぺろの館</a></b><br>マスコットから逃げながら鍵を集める VRChat の脱出ゲーム。1.9万 Visits（共同制作・統括）。</p>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://vrchat.com/home/world/wrld_9c9e71c4-9485-4046-a028-d5c586c22ac2/info"><img src="./profile/works/muru-park.jpg" alt="机の上に色とりどりのムルバックカーが並ぶ、MURU PARK Chicken Race! のタイトル画像" width="100%"></a>
-      <p><b><a href="https://vrchat.com/home/world/wrld_9c9e71c4-9485-4046-a028-d5c586c22ac2/info">MURU PARK Chicken Race!</a></b><br>机の端ぎりぎりで止めて得点を競う VRChat ワールド。落ちたら 0 点。</p>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://pikachu0310.itch.io/mahori"><img src="./profile/works/mahori.jpg" alt="光る杖を持った主人公コハクと相棒のポルが並ぶ、まほりのタイトル画面" width="32%"></a>
+  <a href="https://pikachu0310.itch.io/lick-or-escape"><img src="./profile/works/lick-or-escape.jpg" alt="館の前に集まったマスコットたちと、Lick or Escape のタイトル" width="32%"></a>
+  <a href="https://vrchat.com/home/world/wrld_9c9e71c4-9485-4046-a028-d5c586c22ac2/info"><img src="./profile/works/muru-park.jpg" alt="机の上に色とりどりのムルバックカーが並ぶ、MURU PARK Chicken Race! のタイトル画像" width="32%"></a>
+</p>
+
+- **[まほり 〜虹宝石をさがして〜](https://pikachu0310.itch.io/mahori)** — 杖に呪文を組み合わせて掘り進む採掘アクション。PC のブラウザで遊べます（個人制作）
+- **[Lick or Escape ぺろぺろの館](https://pikachu0310.itch.io/lick-or-escape)** — マスコットから逃げながら鍵を集める VRChat の脱出ゲーム。1.9万 Visits（共同制作・統括）
+- **[MURU PARK Chicken Race!](https://vrchat.com/home/world/wrld_9c9e71c4-9485-4046-a028-d5c586c22ac2/info)** — 机の端ぎりぎりで止めて得点を競う VRChat ワールド。落ちたら 0 点
 
 ## 実績
 
