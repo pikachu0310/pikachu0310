@@ -1,9 +1,6 @@
 # pikachu0310
 
 良い体験をつくるのが好き！ Go のサーバー開発を軸に、Web サービスと VRChat のゲームを作っています。
-
-中高のコンピュータ部で競技プログラミングとゲーム制作を始め、2019 年からは Discord Bot を作って動かしてきました。いまは東京科学大学の [デジタル創作同好会 traP](https://trap.jp) で、部内 SNS [traQ](https://github.com/traPtitech/traQ) のバックエンドのメインメンテナーをしています。
-
 Backend engineer (Go) and VR creator at Institute of Science Tokyo (a.k.a. teruki0310). Building and running software since 2019.
 
 ## 📌 ポートフォリオ — [pichu.dev](https://pichu.dev)
