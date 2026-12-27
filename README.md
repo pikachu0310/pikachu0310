@@ -6,17 +6,15 @@ Backend engineer (Go) and VR creator at Institute of Science Tokyo (a.k.a. teruk
 
 ## 📌 ポートフォリオ — [pichu.dev](https://pichu.dev)
 
-作品・経歴・登壇・記事は **[pichu.dev](https://pichu.dev)** にすべてまとめています。
-
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://pichu.dev"><img src="./profile/portfolio/pichu-dev-home.jpg" alt="pichu.dev のホーム。自己紹介と代表作・制作と活動への入口" width="100%"></a>
-      <p align="center"><b><a href="https://pichu.dev">pichu.dev</a></b> — 作品と活動の一覧</p>
+      <a href="https://pichu.dev"><img src="./profile/portfolio/pichu-dev-home.jpg" alt="pichu.dev のホーム。中央のアバターを囲む NeoShowcase、でかプ、LayerX ハッカソン、VRChat ワールドのカード" width="100%"></a>
+      <p align="center"><b><a href="https://pichu.dev">pichu.dev</a></b> — 作品・登壇・記事</p>
     </td>
     <td width="50%" valign="top">
       <a href="https://pichu.dev/map/"><img src="./profile/portfolio/pichu-dev-map.jpg" alt="pichu.dev のマップ。これまでの人生と活動を項目と線でつないだ図" width="100%"></a>
-      <p align="center"><b><a href="https://pichu.dev/map/">活動マップ</a></b> — これまでの歩みを1枚に</p>
+      <p align="center"><b><a href="https://pichu.dev/map/">活動マップ</a></b> — これまでの歩み</p>
     </td>
   </tr>
 </table>
@@ -26,21 +24,25 @@ Backend engineer (Go) and VR creator at Institute of Science Tokyo (a.k.a. teruk
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://push.trap.games/"><img src="./profile/works/massive-medal-pusher.jpg" alt="クソでっけぇプッシャーゲームのロゴと、メダルが積み上がった VRChat ワールド" width="100%"></a>
+      <a href="https://pichu.dev/works/massive-medal-pusher-cloud-save/"><img src="./profile/works/massive-medal-pusher.jpg" alt="クソでっけぇプッシャーゲームのロゴと、メダルが積み上がった VRChat ワールド" width="100%"></a>
       <h3>クソでっけぇプッシャーゲーム</h3>
-      <p><b>320万 Visits・5万 Favorites・最大同接 1,700 人</b><br>VRChat の巨大メダルプッシャー（チーム制作）。初期のワールド実装と、Go のデータサーバー・クラウドセーブ・Web を担当。</p>
+      <p><b>505万 Visits・約5.3万 Favorites<br>最大同接 1,700 人</b></p>
+      <p>チームで制作した VRChat の巨大メダルプッシャー。初期のワールド実装、クラウドセーブ、Go のデータサーバー、Web を担当。</p>
       <p>
-        <a href="https://vrchat.com/home/world/wrld_1af53798-92a3-4c3f-99ae-a7c42ec6084d/info">ワールド</a> ·
-        <a href="https://push.trap.games/">Web</a> ·
-        <a href="https://github.com/pikachu0310/very-big-medal-pusher-data-server">データサーバー</a> ·
+        <a href="https://vrchat.com/home/world/wrld_1af53798-92a3-4c3f-99ae-a7c42ec6084d/info">VRChat で遊ぶ</a> ·
+        <a href="https://www.youtube.com/watch?v=A6BQCL79juM">紹介動画</a> ·
+        <a href="https://push.trap.games/">ランキング</a> ·
+        <a href="https://github.com/pikachu0310/very-big-medal-pusher-data-server">サーバーのコード</a> ·
         <a href="https://trap.jp/post/2573/">記事</a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://trap.jp/post/2271/"><img src="./profile/works/neoshowcase.jpg" alt="NeoShowcase の技育展2023決勝発表の表紙。管理画面と開発メンバー" width="100%"></a>
+      <a href="https://pichu.dev/works/neoshowcase/"><img src="./profile/works/neoshowcase.jpg" alt="NeoShowcase の技育展2023決勝発表の表紙。管理画面と開発メンバー" width="100%"></a>
       <h3>NeoShowcase</h3>
-      <p><b>1,000 以上のアプリが稼働・技育展2023 ファイナル・GMO インターネット企業賞</b><br>Git から作品を公開できる traP の内製 PaaS。初期のメイン開発者 4 人の 1 人。</p>
+      <p><b>登録アプリ 1,500 件以上<br>技育展2023 ファイナル・GMO インターネット企業賞</b></p>
+      <p>Git から作品を公開できる traP の内製 PaaS。初期のメイン開発者 4 人の 1 人として、管理画面の実装と技育展での発表を担当。</p>
       <p>
+        <a href="https://github.com/traPtitech/NeoShowcase">ソースコード</a> ·
         <a href="https://trap.jp/post/2271/">記事</a> ·
         <a href="https://trap.jp/post/2088/">開発ログ</a> ·
         <a href="https://docs.google.com/presentation/d/1yT5eRL5MlHdntEvaViytcA9luwsCvG79p68yMV0JgE4/edit?slide=id.kf32iJYF">発表スライド</a>
@@ -51,10 +53,13 @@ Backend engineer (Go) and VR creator at Institute of Science Tokyo (a.k.a. teruk
 
 ## 実績
 
-| 年 | |
+| 時期 | 主な活動 |
 | --- | --- |
-| 2026 | [マスコットにべろべろ舐められるワールド](https://vrchat.com/home/world/wrld_1dcfd5d2-f86e-4883-ad8d-4d171023189c/info) 4万 Visits・[MaiRec](https://mairec.pichu.dev/)（maimai のスコア管理）を個人で開発・運用 |
-| 2025 | **ICTSC2025 予選 1 位**・決勝進出 |
+| 2026 | **[LayerX 自律型AI Agentハッカソン](https://x.com/pikachu0310main/status/2126617345485615286) 優勝・CTO 賞** — イベント企画を手伝う「ツドリ」を個人開発 |
+| 2026 | [マスコットにべろべろ舐められるワールド](https://vrchat.com/home/world/wrld_1dcfd5d2-f86e-4883-ad8d-4d171023189c/info) 6.9万 Visits・約5,800 Favorites |
+| 2026 | [MaiRec](https://mairec.pichu.dev/)（maimai のスコア管理）を個人で開発・運用 |
+| 2025–26 | **ICTSC2025 [一次予選 1 位](https://icttoracon.net/archives/10166)・本戦 6 位** |
+| 2024 | **[MIXI Bug Shooting Challenge](https://x.com/traPisct/status/1863193830478024789) 2 位**（個人参加） |
 | 2024 | **traP 冬ハッカソン 最優秀賞** — traQ に LiveKit で通話・画面共有を実装し、本番に統合（[記事](https://trap.jp/post/2598/)） |
 | 2024 | **IVRC2024 LEAP STAGE Unity 賞** — [School Breakin' Tag](https://trap.jp/post/2026/)（プログラミング担当） |
 | 2024 | **TGS2024 Selected Indie 80** — [Stellagate](https://store.steampowered.com/app/2721030/Stellagate/)（プログラマー） |
@@ -63,6 +68,7 @@ Backend engineer (Go) and VR creator at Institute of Science Tokyo (a.k.a. teruk
 | 2023 | [Webエンジニアになろう講習会](https://traptitech.github.io/naro-text/) のサーバー講師。Go の教材を執筆 |
 | 2019– | Discord Bot を作って動かし始める（高校） |
 | 中高 | コンピュータ部で競技プログラミングとゲーム制作 |
+| 幼稚園 | この頃から Flash ゲームで遊んだり、ニコニコ動画を見たりしていた |
 
 **→ 全部の作品と担当範囲は [pichu.dev](https://pichu.dev) へ**
 
