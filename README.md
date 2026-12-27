@@ -1,6 +1,7 @@
 # pikachu0310
 
 良い体験をつくるのが好き！ Go のサーバー開発を軸に、Web サービスと VRChat のゲームを作っています。
+
 Backend engineer (Go) and VR creator at Institute of Science Tokyo (a.k.a. teruki0310). Building and running software since 2019.
 
 ## 📌 ポートフォリオ — [pichu.dev](https://pichu.dev)
